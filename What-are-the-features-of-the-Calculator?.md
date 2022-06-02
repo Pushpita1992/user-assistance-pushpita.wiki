@@ -11,4 +11,3 @@ Calculator app comes in various flavours, depending on your needs:
 
 ### Example:
 This is how a calculator looks like: 
-https://github.com/Pushpita1992/user-assistance-pushpita/blob/main/881e186c8ffb9d608bbfe99b3c8f9862.jpg
