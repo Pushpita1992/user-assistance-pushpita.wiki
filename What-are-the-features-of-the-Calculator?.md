@@ -13,3 +13,6 @@ Calculator app comes in various flavours, depending on your needs:
 This is how a calculator looks like: 
 
 https://github.com/Pushpita1992/user-assistance-pushpita/blob/main/Capture.PNG
+
+If you have questions, contact
+[candy.pushpita@gmail.com](mailto:candy.pushpita@gmail.com)
